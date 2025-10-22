@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laela – Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <h1 class="logo">Laela</h1>
+      <nav class="nav">
+        <a href="works.html">Works</a>
+        <a href="blog.html">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h2>Halo! Namaku Laela,<br><span>Web Developer</span></h2>
+        <p>
+          Aku adalah seseorang yang suka belajar hal baru,
+          terutama di bidang teknologi, desain, dan pengembangan diri.
+        </p>
+        <a href="single-blog.html" class="btn-primary">about me</a>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/image/formal.jpg" alt="Laela photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT POSTS -->
+  <section class="recent-posts">
+    <div class="container">
+      <div class="section-header">
+        <h3>Recent posts</h3>
+        <a href="#">View all</a>
+      </div>
+      <div class="posts-grid">
+        <article class="post-card">
+          <h4>Perjalanan Kuliah Saya</h4>
+          <p class="meta">22 Oktober 2025 | Cerita Pribadi, Kampus</p>
+          <p>
+            Saya memulai kuliah di jurusan Teknik Informatika dengan semangat besar.
+            Awalnya memang cukup menantang, tapi semakin lama saya semakin
+            menikmati proses belajar dan berkembang di bidang ini.
+          </p>
+        </article>
+
+        <article class="post-card">
+          <h4>Proyek Pertama Saya</h4>
+          <p class="meta">20 Oktober 2023 | UI Design, Web Development</p>
+          <p>
+            Proyek pertama saya adalah membuat Alat Pendeteksi Kelembaban dan Suhu Ruangan 
+            menggunakan arduino dan sensor suhu pada saat duduk di bangku SMK. Saya berharap
+            dirancang dan dikembangkan menjadi sesuatu yang interaktif.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED WORKS -->
+  <section class="featured-works">
+    <div class="container">
+      <h3 class="section-title">Featured works</h3>
+
+      <article class="work-item">
+        <img src="assets/image/toklen.png" alt="Designing Dashboards">
+        <div class="work-info">
+          <h4>Membuat Toko Online</h4>
+          <div class="work-meta">
+            <span class="year">2024</span>
+            <span class="category">Toko Online</span>
+          </div>
+          <p>Proyek ini bertujuan untuk membangun sebuah website toko online yang memudahkan penjual dan 
+            pembeli dalam bertransaksi secara digital. Dengan desain yang responsif dan fitur yang lengkap, 
+            pengguna dapat menikmati pengalaman belanja yang cepat dan praktis.</p>
+        </div>
+      </article>
+
+      <article class="work-item">
+        <img src="assets/image/tongsam.jpg" alt="Vibrant Portraits of 2020">
+        <div class="work-info">
+          <h4>Membuat Tong Sampah Otomatis</h4>
+          <div class="work-meta">
+            <span class="year">2023</span>
+            <span class="category">Tong Sampah Otomatis</span>
+          </div>
+          <p>Tong sampah otomatis ini dirancang menggunakan sensor ultrasonik untuk mendeteksi keberadaan tangan. 
+            Ketika tangan mendekat, tutup akan terbuka secara otomatis sehingga lebih higienis dan praktis digunakan.</p>
+        </div>
+      </article>
+
+      <article class="work-item">
+        <img src="assets/image/praktek.jpg" alt="36 Days of Malayalam type">
+        <div class="work-info">
+          <h4>Membuat Alat Pendeteksi Kelembaban dan Suhu Ruangan</h4>
+          <div class="work-meta">
+            <span class="year">2023</span>
+            <span class="category">Deteksi suhu</span>
+          </div>
+          <p>Alat ini dibuat untuk mendeteksi tingkat kelembapan dan suhu ruangan secara real-time menggunakan sensor DHT11. 
+            Data yang ditampilkan dapat membantu pengguna menjaga kondisi lingkungan agar tetap nyaman dan sehat.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="social-links">
+      <a href="#"><img src="assets/image/fb.webp" alt="Facebook"></a>
+      <a href="#"><img src="assets/image/ig.png" alt="Instagram"></a>
+      <a href="#"><img src="assets/image/twitter.jpeg" alt="Twitter"></a>
+      <a href="#"><img src="assets/image/linkedin.png" alt="LinkedIn"></a>
+    </div>
+    <p>Copyright ©2025 All rights reserved</p>
+  </footer>
+
+<!-- Bagian Contact -->
+<section id="contact" class="contact-section">
+  <h2>Hubungi Saya</h2>
+  <p>Jika kamu ingin berkolaborasi atau sekadar menyapa, silakan kirim pesan melalui form di bawah ini 👇</p>
+
+  <form class="contact-form" action="mailto:emailkamu@example.com" method="POST" enctype="text/plain">
+    <input type="text" name="nama" placeholder="Nama kamu" required />
+    <input type="email" name="email" placeholder="Email kamu" required />
+    <textarea name="pesan" rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+    <button type="submit">Kirim Pesan</button>
+  </form>
+
+  <div class="contact-info">
+    <p>Atau hubungi saya melalui:</p>
+    <a href="https://wa.me/qr/A43HY7WLFCBGJ1" target="_blank">WhatsApp</a> |
+    <a href="mailto:nurlaelasucisafitri@gmail.com">Email</a> |
+    <a href="https://www.instagram.com/laelnsf?igsh=MTRzc3RwNzU4YXU2Yg==" target="_blank">Instagram</a>
+  </div>
+</section>
+
+
+</body>
+</html>
